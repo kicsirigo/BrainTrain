@@ -1,0 +1,30 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+
+# Test & coverage outputs
+coverage/
+playwright-report/
+test-results/
+blob-report/
+
+# Local env & OS
+.env
+.env.*
+*.local
+.DS_Store
+
+# Never commit agent metadata
+.agents/
+
+# Android & release signing artifacts (never commit keystores or APKs)
+*.jks
+*.keystore
+keystore.properties
+android/local.properties
+android/app/build/
+android/build/
+android/.gradle/
+release-artifacts/
+*.apk
